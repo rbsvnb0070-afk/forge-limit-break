@@ -1,4 +1,4 @@
-# FORGE: LIMIT BREAK
+# FORGE: LIMIT BREAK---이 모든것은 chatgpt codex로 제작되었습니다
 
 직접 무기를 제작하고, 모루에서 강화하고, 강해진 무기로 보스에 도전하는 한국어 브라우저 게임입니다. Three.js로 대장간과 무기를 그리고, Canvas로 2D 전투를 구현했습니다. 저장은 브라우저의 LocalStorage를 사용합니다.
 
